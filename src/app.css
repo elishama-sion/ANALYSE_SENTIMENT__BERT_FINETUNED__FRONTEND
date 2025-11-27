@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-hand: 'Caveat', cursive;
+
+  --animate-blob: blob 7s infinite;
+
+  @keyframes blob {
+    0% {
+      transform: translate(0px, 0px) scale(1);
+    }
+
+    33% {
+      transform: translate(30px, -50px) scale(1.1);
+    }
+
+    66% {
+      transform: translate(-20px, 20px) scale(0.9);
+    }
+
+    100% {
+      transform: translate(0px, 0px) scale(1);
+    }
+  }
+}
+
+/* Import Caveat Font */
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&display=swap');
+
+/* Force Dark Mode Only */
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply font-hand antialiased overflow-x-hidden min-h-screen selection:bg-cyan-500/30 text-xl;
+  @apply bg-slate-950 text-slate-100;
+}
+
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
